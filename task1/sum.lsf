@@ -1,0 +1,10 @@
+#!/bin/bash
+#BSUB -J sum
+#BSUB -P lab2
+#BSUB -W 00:10
+#BSUB -n 1
+#BSUB -e error1.log
+#BSUB -o output1.log
+
+export OMP_NUM_THREADS=4  # Управление числом потоков
+./sum

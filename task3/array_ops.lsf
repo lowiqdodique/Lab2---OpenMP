@@ -1,0 +1,10 @@
+#!/bin/bash
+#BSUB -J array_ops
+#BSUB -P lab2
+#BSUB -W 00:20
+#BSUB -n 1
+#BSUB -e error3.log
+#BSUB -o output3.log
+
+export OMP_NUM_THREADS=4
+./array_ops

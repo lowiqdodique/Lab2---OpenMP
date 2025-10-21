@@ -1,0 +1,10 @@
+#!/bin/bash
+#BSUB -J quicksort
+#BSUB -P lab2
+#BSUB -W 00:10
+#BSUB -n 1
+#BSUB -e error2log
+#BSUB -o output2log
+
+export OMP_NUM_THREADS=4
+./quicksort
